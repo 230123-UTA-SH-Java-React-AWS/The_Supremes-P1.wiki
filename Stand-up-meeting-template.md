@@ -1,4 +1,5 @@
 Stand-up meeting / team check in
+
 Khareen
 * Currently working on: 
 * Time expected to finish this: 
